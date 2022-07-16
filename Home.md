@@ -1,0 +1,8 @@
+Welcome to the Job Search Question Code Examples wiki!
+
+The point of this project is to show how I would answer different questions that have been asked in Job Interviews where a person is asked to code something.  My examples are all coded (as far as it is possible) in C++, C#, Visual Basic.NET and F#.  During this process, I have learned a lot about some of the languages and others are old hat for me.  In this wiki, I will give you a good description of the questions.
+
+# Questions
+* Linked List Reverse Order
+* Max Number of concurrent employees 
+* Compare 2 version numbers

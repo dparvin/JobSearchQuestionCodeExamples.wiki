@@ -5,4 +5,4 @@ The point of this project is to show how I would answer different questions that
 # Questions
 * Linked List Reverse Order
 * Max Number of concurrent employees 
-* [Compare 2 version numbers](/Compare Two Version Numbers)
+* [Compare 2 version numbers](Compare Two Version Numbers)

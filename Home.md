@@ -7,3 +7,7 @@ The point of this project is to show how I would answer different questions that
 * [Max Number of concurrent employees](Max-Number-Of-Concurrent-Employees) 
 * [Compare 2 version numbers](Compare-Two-Version-Numbers)
 * [Find the missing element in an array](Find-Missing-Number)
+* [Roman Numerals to Integer](Roman-To-Integer)
+* [Ransom Note](Ranson-Note)
+* [Fizz Buzz](Fizz-Buzz)
+* [The K Weakest Rows in a Matrix](Weekest-Rows-In-Matrix)

@@ -11,4 +11,4 @@ The point of this project is to show how I would answer different questions that
 * [Ransom Note](Ranson-Note)
 * [Fizz Buzz](Fizz-Buzz)
 * [The K Weakest Rows in a Matrix](Weekest-Rows-In-Matrix)
-* [Median of Two Sorted Arrays(Median of two arrays)
+* [Median of Two Sorted Arrays](Median of two arrays)

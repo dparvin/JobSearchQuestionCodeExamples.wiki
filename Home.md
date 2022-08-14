@@ -14,7 +14,7 @@ The point of this project is to show how I would answer different questions that
 * [Median of Two Sorted Arrays](Median-of-two-arrays)
 
 #Contest 306
-*[Largest Local Values in a Matrix](Largest-Local-Values-in-a-Matrix)
-*[Node With Highest Edge Score](Node-With-Highest-Edge-Score)
-*[Construct Smallest Number From DI String](Construct-Smallest-Number-From-DI-String)
-*[Count Special Integers](Count-Special-Integers)
+* [Largest Local Values in a Matrix](Largest-Local-Values-in-a-Matrix)
+* [Node With Highest Edge Score](Node-With-Highest-Edge-Score)
+* [Construct Smallest Number From DI String](Construct-Smallest-Number-From-DI-String)
+* [Count Special Integers](Count-Special-Integers)
